@@ -32,14 +32,14 @@ This project was created as a study of procedural generation, pixel art renderin
 
 ## File Description
 
-| **FILE**       | **DESCRIPTION**                                                                 |
-| :------------: | ------------------------------------------------------------------------------- |
-| `assets`       | Contains the resources required for the repository.                             |
-| `index.html`   | Main HTML structure, DaisyUI components, and Tailwind CSS utility classes.      |
-| `script.js`    | Procedural generation, Canvas 2D rendering, animation, depth, and interactions. |
-| `planets.json` | Planet types, color palettes, lighting, rings, moons, and generation settings.  |
-| `LICENSE`      | Proprietary license and usage restrictions for the project.                     |
-| `README.md`    | The README file you are currently reading 😉.                                   |
+| **FILE**       | **DESCRIPTION**                                                                      |
+| :------------: | ------------------------------------------------------------------------------------ |
+| `assets`       | Contains the resources required for the repository.                                  |
+| `index.html`   | Main HTML structure, DaisyUI components, and Tailwind CSS utility classes.           |
+| `script.js`    | Procedural generation, Canvas 2D rendering, animation, depth, and interactions.      |
+| `planets.json` | Planet types, color palettes, lighting, rings, moons, and generation settings.       |
+| `LICENSE`      | Defines the terms and conditions for using, modifying, and distributing the project. |
+| `README.md`    | The README file you are currently reading 😉.                                        |
 
 ## Installation & Usage
 
